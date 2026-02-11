@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lta-green: #3CCF91;
+  --color-lta-navy: #1F3C88;
+  --color-lta-deepBlue: #1F3C88;
+  --color-lta-midBlue: #2F6FED;
+  --color-lta-blue: #58B0E2;
+  --color-lta-teal: #4FD1C5;
+  --color-lta-white: #FAFAFA;
+  --color-lta-charcoal: #1A1A1A;
+  --color-lta-neutral-900: #1A1A1A;
+  --color-lta-neutral-800: #2B2D31;
+  --color-lta-neutral-600: #6C6F7A;
+  --color-lta-neutral-400: #A8ABB4;
+  --color-lta-neutral-200: #E8E9ED;
+  --color-lta-neutral-100: #FAFAFA;
+  --font-sans: 'Poppins', sans-serif;
+  --font-heading: 'Neue Machina', sans-serif;
+}
+
+@layer utilities {
+  .bg-lta-pattern {
+    background-image: radial-gradient(#1F3C88 0.5px, transparent 0.5px), radial-gradient(#1F3C88 0.5px, #FAFAFA 0.5px);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+    opacity: 0.08;
+  }
+}
+
+@font-face {
+  font-family: 'Neue Machina';
+  src: url('/fonts/NeueMachina-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neue Machina';
+  src: url('/fonts/NeueMachina-Ultrabold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neue Machina';
+  src: url('/fonts/NeueMachina-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
