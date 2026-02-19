@@ -1,20 +1,60 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Lead Tutors Academy
 
-# Run and deploy your AI Studio app
+Lead Tutors Academy is a modern marketing and lead-generation site for a tutoring company. It showcases private tutoring, test prep, and study skills support, and includes a resource library with long-form articles for parents and students.
 
-This contains everything you need to run your app locally.
+The site is built as a single-page React application with client-side routing and responsive design.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1RwaJ_a6m2DhZpqNL59smsiPRNhfY45-E
+## Tech Stack
 
-## Run Locally
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- EmailJS (for contact/lead capture)
 
-**Prerequisites:**  Node.js
+## Features
 
+- Hero and program sections tailored for parents and students
+- Dedicated Tutors page with matching wizard and subject directory
+- Resource Library with:
+  - `/resources` gallery view
+  - `/resources/:slug` article detail pages
+- Legal pages (Privacy Policy, Terms of Use)
+- Responsive layout for desktop and mobile
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or later recommended)
+
+### Install and Run Locally
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open the URL printed in your terminal (usually `http://localhost:5173`) in your browser.
+
+## Build for Production
+
+To create an optimized production build:
+
+```bash
+npm run build
+```
+
+To preview the built app locally:
+
+```bash
+npm run preview
+```
